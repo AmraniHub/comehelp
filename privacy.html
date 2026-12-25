@@ -18,7 +18,7 @@
 <ul>
 <li>ComeHelp exists for one thing: warning the people in your group of a danger, and showing where it is.</li>
 <li>We collect only what that needs. No advertising, no analytics, no tracking, and we never sell or share data for marketing.</li>
-<li>Your location is read only when you send an alert (or choose to share it again), and your group sees it for <b>5 minutes</b>. Then it is deleted from our server and disappears from the app.</li>
+<li>Your location is read only while you use the app: on the Alert screen, so the position is ready, and on an alert's map, to show your distance. It leaves your phone only when you send an alert (or share your place again), and your group sees it for <b>5 minutes</b>. Then it is deleted from our server and disappears from the app.</li>
 <li>The 10-second voice note you record with an alert is deleted after the same 5 minutes. A voice message to another member can be heard <b>once</b> and is deleted as it is played, or after <b>10 minutes</b> if nobody plays it.</li>
 <li>You can delete your account and data at any time, in the app or by email.</li>
 </ul>
@@ -27,7 +27,7 @@
 <table>
 <tr><th>Data</th><th>Why</th><th>Who sees it</th><th>How long</th></tr>
 <tr><td>Your name, phone number and (optionally) where you live</td><td>So the members of your group know who sends an alert, can call you, and so the admin can approve you</td><td>Your group's admins; the other members see your name and place with your alerts, and your number only if you allow it (or for the no-internet SMS backup, see below)</td><td>While you are in a group</td></tr>
-<tr><td>Precise location (GPS), only when you send an alert or share it again</td><td>To show the place of the danger on the app's map</td><td>The members of your group, inside that alert</td><td><b>5 minutes</b>, or less if the alert is ended sooner</td></tr>
+<tr><td>Precise location (GPS), sent only with an alert or when you share it again</td><td>To show the place of the danger on the app's map</td><td>The members of your group, inside that alert</td><td><b>5 minutes</b>, or less if the alert is ended sooner</td></tr>
 <tr><td>A 10-second voice note recorded after you send an alert</td><td>So the group hears what is happening; their phones play it between sirens</td><td>The members of your group</td><td><b>5 minutes</b>, or less if the alert is ended sooner</td></tr>
 <tr><td>Voice messages (up to 1 minute) you send to a member or to your group</td><td>Quick, private messages between neighbours</td><td>Only the member(s) you send it to, once each</td><td>Until it is played (each listener's copy is deleted as it is handed over), or <b>10 minutes</b> if unheard</td></tr>
 <tr><td>Alerts you send (type, note, time), your "I'm coming" answers, and reports</td><td>So the group sees what is happening and who is coming</td><td>The members of your group; reports also reach us, to stop abuse</td><td>12 months (without the location or voice)</td></tr>
@@ -46,8 +46,11 @@
 <li>The microphone is used only while you are recording, after you press the SOS button or the record button.</li>
 </ul>
 
+<h3>An alert waiting for the internet</h3>
+<p>An alert that cannot reach our server is kept on your phone, with its location, and sent when the network is back. After 10 minutes the app deletes that location from your phone and tells you the alert did not get through; the alert is then only recorded for your group once you are online, without ringing anyone and without a place. If you cancel a waiting alert, it is deleted from your phone; if it may already have reached the group, it is ended there as a false alarm.</p>
+
 <h3>The SMS backup</h3>
-<p>With no internet, ComeHelp opens your phone's own SMS app with the alert written and your group's numbers filled in; you press Send, so the text goes from your SMS app like any other. Since version 1.2.4 the app has no SMS permission and never sends or reads an SMS itself. That text includes the location as numbers, and it stays in the members' SMS inbox like any other text: we cannot delete it. (Versions before 1.2.2 read incoming SMS only to recognise an alert texted by a member of your group.) The app never stores or uploads your messages.</p>
+<p>With no internet, ComeHelp opens your phone's own SMS app with the alert written and your group's numbers filled in; you press Send, so the text goes from your SMS app like any other. Since version 1.2.4 the app has no SMS permission and never sends or reads an SMS itself. That text includes the location as a map link, and it stays in the members' SMS inbox like any other text: we cannot delete it. (Versions before 1.2.2 read incoming SMS only to recognise an alert texted by a member of your group.) The app never stores or uploads your messages.</p>
 
 <h3>Maps</h3>
 <p>The map is shown inside the app; it does not open another map app. Map pictures (satellite and street map) are downloaded from public map services; those requests carry only the map area, not your identity. The phone keeps map pictures for up to 3 days after they were last shown, so a place seen once draws again without the internet.</p>
